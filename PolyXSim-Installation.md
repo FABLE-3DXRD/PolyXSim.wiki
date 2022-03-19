@@ -31,7 +31,7 @@ The installation of modules is easiest if **Python 2.4** or later is installed. 
 For full functionality of **PolyXSim** the following modules need to be installed. 
 
   * [FabIO](https://github.com/silx-kit/fabio) _FABle Input Output library_
-  * [xfab] (https://github.com/FABLE-3DXRD/xfab) _Xtallographic library for FABle_
+  * [xfab](https://github.com/FABLE-3DXRD/xfab) _Xtallographic library for FABle_
   * PIL (python imaging library) - [http://www.pythonware.com](http://www.pythonware.com/)
   * numpy - [http://www.numpy.org](http://www.numpy.org/)
   * scipy - [http://www.scipy.org/Download](http://www.scipy.org/Download/)
