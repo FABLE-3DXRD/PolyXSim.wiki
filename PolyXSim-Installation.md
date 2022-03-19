@@ -35,7 +35,7 @@ For full functionality of **PolyXSim** the following modules need to be installe
   * PIL (python imaging library) - [http://www.pythonware.com](http://www.pythonware.com/)
   * numpy - [http://www.numpy.org](http://www.numpy.org/)
   * scipy - [http://www.scipy.org/Download](http://www.scipy.org/Download/)
-  * PyCifRW - python library for reading and writing CIF files - <http://pycifrw.berlios.de/> (I you install this on an Linux distribution, you might have to install the Python development libraries as well. On Ubuntu (or distributions build from Ubuntu) this can be done on the command line: &gt; sudo apt-get install python-dev) 
+  * PyCifRW - python library for reading and writing CIF files - <https://www.iucr.org/resources/cif/software/pycifrw> (I you install this on an Linux distribution, you might have to install the Python development libraries as well. On Ubuntu (or distributions build from Ubuntu) this can be done on the command line: &gt; sudo apt-get install python-dev) 
 
 The most recent version of FabIO and xfab is available at here at Github:
 
