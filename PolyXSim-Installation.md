@@ -1,6 +1,8 @@
 ## Installation
 
-The program can be downloaded from the [Fable](http://sourceforge.net/project/showfiles.php?group_id=82044) page on [sourceforge.net](http://sourceforge.net/). Presently the code has been distributed as a zip package or a compressed tarball of the source code. Download either one and unpack it. 
+_**OBS: In the process of updating the information. Therefore, it is currently partly obsolete.**_
+
+The program can be downloaded can be acquired from [Github](http://github.com) from the [Fable-3DXRD] (https://github.com/FABLE-3DXRD). Presently the code has been distributed as a zip package or a compressed tarball of the source code. Download either one and unpack it. 
     
     e.g.
     tar xvzf PolyXSim-1.0.0.tar.gz
@@ -35,15 +37,17 @@ For full functionality of **PolyXSim** the following modules need to be installe
   * scipy - [http://www.scipy.org/Download](http://www.scipy.org/Download/)
   * PyCifRW - python library for reading and writing CIF files - <http://pycifrw.berlios.de/> (I you install this on an Linux distribution, you might have to install the Python development libraries as well. On Ubuntu (or distributions build from Ubuntu) this can be done on the command line: &gt; sudo apt-get install python-dev) 
 
-SVN branch of FabIO and xfab is available at 
-    
-    svn co https://fable.svn.sourceforge.net/svnroot/fable/fabio
-    svn co https://fable.svn.sourceforge.net/svnroot/fable/xfab
-    
+The most recent version of FabIO and xfab is available at here at Github:
+
+    https://github.com/FABLE-3DXRD/polyxsim - goto Code - Download ZIP
+    https://github.com/FABLE-3DXRD/xfab - goto Code - Download ZIP
+
+or make a clone of the code using Git.
+
 
 these are installed by: 
     
-    cd fabio/trunk (or cd xfab/trunk)
+    cd PolyXSim/ (or cd xfab/)
     python setyp.py install    (posibly with sudo in front if running a linux dist.)
     
 
