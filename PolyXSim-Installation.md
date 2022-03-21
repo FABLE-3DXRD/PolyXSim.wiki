@@ -24,7 +24,3 @@ For full functionality of **PolyXSim** the following modules need to be installe
   * numpy - [http://www.numpy.org](http://www.numpy.org/)
   * scipy - [http://www.scipy.org/Download](http://www.scipy.org/Download/)
   * PyCifRW - library for reading and writing CIF files by J. Hester <https://bitbucket.org/jamesrhester/pycifrw/src/development/> 
-
-    https://github.com/FABLE-3DXRD/xfab - goto Code - Download ZIP
-
-or make a clone of the code using Git.
