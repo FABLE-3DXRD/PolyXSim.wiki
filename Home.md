@@ -8,7 +8,7 @@
   * To simulate 3DXRD diffraction patterns for debugging of indexing, overlap and integration routines 
   * To simulate patterns for a specific material to estimate the degree of spot overlap, and thereby feasibility, before an actual experiment is performed. This implies some statistics on the images – to be handled by a separate module. 
 
-The geometry is idealized as follows: a horizontal monochromatic beam of no divergence/ energy-spread; data acquisition while rotating sample around one axis (the omega-axis) in equidistant steps; detector perpendicular or tilted relative to the beam in a fixed distance to the centre-of-rotation; detector accounting for spatial distortion, point-spread function and flood field. Coordinate systems as defined Geometry_version_1.0.X.pdf and in H.F. Poulsen.[1] 
+The geometry is idealized as follows: a horizontal monochromatic beam of no divergence/ energy-spread; data acquisition while rotating sample around one axis (the omega-axis) in equidistant steps; detector perpendicular or tilted relative to the beam in a fixed distance to the centre-of-rotation; detector accounting for spatial distortion, point-spread function and flood field. Coordinate systems as defined Geometry_version_1.0.9.pdf, H.F. Poulsen.[1] and H.O. Sørensen et al. [[2](https://doi.org/10.1524/zkri.2012.1438)]. If you use PolyXSim for your work, please reference the [H.O. Sørensen et al. (2012)](https://doi.org/10.1524/zkri.2012.1438)
 
 The 3DXRD diffraction patterns can be simulated for a multi-phase material with any number of grains. The sample geometry can be either cylindrical or box shaped, and it is possible to simulate the resulting diffraction patterns both when assuming that all grains are fully illuminated at all times, and when the beam width is smaller than the sample dimensions. The space groups and lattice parameters for each phase must be given in the input file along with the maximum value of theta for which to generate reflections ![2]. Alternatively the crystallographic information can be read from a [crystallographic information file](http://ww1.iucr.org/cif/index.html) (.cif) or a [protein data bank](http://www.wwpdb.org/docs.html) (.pdb) file. 
 
@@ -129,5 +129,6 @@ This software is provided by the copyright holders and contributors "AS IS" and 
 
 ## References
 
-  1. Poulsen, H.F., _Three-dimensional X-ray diffraction microscopy. Mapping polycrystals and their dynamics._ (Springer Tracts in Modern Physics, v. 205) (Springer, Berlin, 2004) 
-  2. Le Page, Y and Gabe, E.J., _J. Appl. Cryst._ (1979) **12**, 454-466. 
+  1. Poulsen, H.F., _Three-dimensional X-ray diffraction microscopy. Mapping polycrystals and their dynamics._ (Springer Tracts in Modern Physics, v. 205) (Springer, Berlin, 2004)
+  2. Sørensen H.O., Schmidt S., Wright J.P., Vaughan G.B.M., Techert S., Garman E.F., Oddershede J., Davaasambu J., Paithankar K.S., Gundlach C. Poulsen H.F., _Z. Kristallogr._ (2012) **227**, 63-78. [DOI: 10.1524/zkri.2012.1438](https://doi.org/10.1524/zkri.2012.1438)  
+  3. Le Page, Y and Gabe, E.J., _J. Appl. Cryst._ (1979) **12**, 454-466. 
