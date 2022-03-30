@@ -313,7 +313,7 @@ Y being the phase number id
     gen_eps_phase_1 1 0 0.02 0 0.01
     
 
-The strain tensors can also been specifically input for every grain 
+The strain tensors can also been specifically input for every grain (OBS: [Currently there is a bug - see this to make to sure it is working](https://github.com/FABLE-3DXRD/PolyXSim/issues/11))
 
   * eps_grains__X_ _eps11 eps12 eps13 eps22 eps23 eps33_ _(X is an integer number)_
 
